@@ -27,18 +27,21 @@ public class AnonAccountController {
         return anonAccountService.listByUser(userId);
     }
 
+    // 封禁匿名账号
     @PostMapping("/ban/{id}")
     public String ban(@PathVariable Long id) {
         anonAccountService.banAnonAccount(id);
         return "封禁成功";
     }
 
+    // 解封匿名账号
     @PostMapping("/unban/{id}")
     public String unban(@PathVariable Long id) {
         anonAccountService.unbanAnonAccount(id);
         return "解封成功";
     }
 
+    // 删除匿名账号
     @DeleteMapping("/delete/{id}")
     public String delete(@PathVariable Long id) {
         anonAccountService.deleteAnonAccount(id);
