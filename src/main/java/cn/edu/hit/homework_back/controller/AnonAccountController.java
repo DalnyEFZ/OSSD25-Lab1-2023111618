@@ -7,6 +7,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+//匿名账号接口
 @RestController
 @RequestMapping("/api/anon")
 public class AnonAccountController {
