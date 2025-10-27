@@ -22,11 +22,13 @@ public class MyPostsController {
     @Autowired
     private ReplyService replyService;
 
+    // 查询某用户所有主题帖
     @GetMapping("/{userId}/my-posts")
     public List<Post> getMyPosts(@PathVariable Long userId) {
         return postService.listByUserId(userId);
     }
 
+    // 查询某用户所有回复帖
     @GetMapping("/{userId}/my-replies")
     public List<Reply> getMyReplies(@PathVariable Long userId) {
         return replyService.listByUserId(userId);
